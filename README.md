@@ -8,6 +8,7 @@ debugging, and version control workflows.
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch / Department:**  First Year AIML
 - **Academic Year:** 2026-2027
+-**GitHub:** 
 ## 📁Repository Structure
 - `assignment1.c` - AI Coding Tutor & Error Debugging
 - `assignment2.c` - Basic File I/O (Write & Read)
